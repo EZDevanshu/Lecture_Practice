@@ -5,7 +5,7 @@ const app = express();
 
 app.use(express.json())
 
-
+// data base url link
 const DB_URL = "mongodb://localhost:27017/user"
 
 mongoose.connect(DB_URL)
