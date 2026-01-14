@@ -7,9 +7,9 @@ app.use(express.json())
 
 // data base url link
 const DB_URL = "mongodb://localhost:27017/user"
-
+// connect with mongo server 
 mongoose.connect(DB_URL)
-    .then(() => { console.log("user databse Connected !") })
+    .then(() => { console.log("user databse Connected !  ") })
     .catch((err) => { console.error(err) });
 
 // THIS IS FOR SAFTY REASON BCOZ WE DON'T WANT TO WRITE CODE OF EACH FIELD....
